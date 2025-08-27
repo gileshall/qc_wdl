@@ -1,0 +1,36 @@
+# Git files
+.git
+.gitignore
+
+# Test files and outputs
+test_output/
+testdata/
+*.fastq.gz
+*.fastq
+*.bam
+*.sam
+*.html
+*.txt
+*.zip
+
+# WDL files (not needed in container)
+*.wdl
+*.json
+
+# Documentation
+README.md
+*.md
+
+# Build artifacts
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo 
